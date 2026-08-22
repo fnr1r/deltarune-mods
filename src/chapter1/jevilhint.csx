@@ -1,4 +1,4 @@
-// jevilhint v1 by fnrir
+// jevilhint v1.0.1 by fnrir
 //
 // Adds a Pirouette description and turn indicator.
 //
@@ -43,25 +43,25 @@ function zzz_mod_jevilhint_turn_hook()
             pir_new_desc = "Nothing#(sound)";
             break;
         case 1:
-            pir_new_desc = "Rakunda#on Jevil";
+            pir_new_desc = "DEF down#on Jevil";
             break;
         case 2:
-            pir_new_desc = "Sukunda#on party";
+            pir_new_desc = "INV-FRAME#debuff";
             break;
         case 3:
-            pir_new_desc = "Rakukaja#on party";
+            pir_new_desc = "DEF up#on party";
             break;
         case 4:
             pir_new_desc = "Nothing#(bird)";
             break;
         case 5:
-            pir_new_desc = "Heal#random ally";
+            pir_new_desc = "Heal rand#ally";
             break;
         case 6:
             pir_new_desc = "Swap MAXHP#on party";
             break;
         case 7:
-            pir_new_desc = "Tarukaja#on Jevil";
+            pir_new_desc = "ATK up#on Jevil";
             break;
         case 8:
             pir_new_desc = "Heal#party";
